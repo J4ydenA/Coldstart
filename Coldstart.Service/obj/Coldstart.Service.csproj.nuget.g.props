@@ -13,7 +13,4 @@
     <SourceRoot Include="C:\Users\Sermon\.nuget\packages\" />
     <SourceRoot Include="C:\Program Files (x86)\Microsoft Visual Studio\Shared\NuGetPackages\" />
   </ItemGroup>
-  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <Import Project="$(NuGetPackageRoot)microsoft.diagnostics.tracing.traceevent\3.2.3\buildTransitive\Microsoft.Diagnostics.Tracing.TraceEvent.props" Condition="Exists('$(NuGetPackageRoot)microsoft.diagnostics.tracing.traceevent\3.2.3\buildTransitive\Microsoft.Diagnostics.Tracing.TraceEvent.props')" />
-  </ImportGroup>
 </Project>

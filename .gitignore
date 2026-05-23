@@ -1,1 +1,5 @@
-"bin/obj/*.user.vs/*.suo" 
+bin/
+obj/
+.vs/
+*.user
+*.suo

@@ -50,14 +50,6 @@
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
           "dependencies": {
-            "Microsoft.Data.Sqlite": {
-              "target": "Package",
-              "version": "[10.0.8, )"
-            },
-            "Microsoft.Diagnostics.Tracing.TraceEvent": {
-              "target": "Package",
-              "version": "[3.2.3, )"
-            },
             "Microsoft.Win32.Registry": {
               "target": "Package",
               "version": "[5.0.0, )"
