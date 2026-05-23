@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Coldstart.Service")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+347ff337f8ab95d54125f20ad3f984588a870a30")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6c2e81eda4ca91acbc610075d0adf3032830bcd")]
 [assembly: System.Reflection.AssemblyProductAttribute("Coldstart.Service")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Coldstart.Service")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
