@@ -1,5 +1,13 @@
-bin/
-obj/
+# build output
+[Bb]in/
+[Oo]bj/
+
+# visual studio / rider
 .vs/
 *.user
 *.suo
+*.userosscache
+*.sln.docstates
+
+# misc
+$null
